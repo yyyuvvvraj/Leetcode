@@ -1,0 +1,22 @@
+class Solution {
+public:
+    bool isPrefixString(string s, vector<string>& words) {
+        string check;
+
+        for(string &word : words){
+            check += word;
+
+            if(check == s){
+                return true;
+            }
+            if(check.length() > s.length()){
+                return false;
+            }
+        }
+
+        return false;
+    }
+};
+//
+// Created by Yuvraj Rajni Sachin Deshmukh on 19/12/26.
+//
